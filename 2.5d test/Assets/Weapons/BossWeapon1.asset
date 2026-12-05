@@ -1,0 +1,57 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 26a14796e31607d48aa17d1554eab52f, type: 3}
+  m_Name: BossWeapon1
+  m_EditorClassIdentifier: Assembly-CSharp::WeaponSO
+  displayName: PLACEHOLDER
+  icon: {fileID: 21300000, guid: 90422ad2874e1e648b73d0008f3c9516, type: 3}
+  modelPrefab: {fileID: 0}
+  damageScale: 2.2
+  range: 3.3
+  arc: 150
+  attackSpeed: 1
+  holdToRepeat: 0
+  hitStop: -1
+  attackSound: {fileID: 8300000, guid: 7d0f58470429e734582a5a41f7d9a43b, type: 3}
+  attackVolume: 0.85
+  soundAtHit: 1
+  soundSkip: 0.02
+  attackPitch: 0.82
+  combo:
+  - state: Attack1
+    startTime: 0
+    chainedStartTime: 0.4
+    hitTime: 0.6
+    chainTime: 1.2
+    endTime: 1.2
+    lunge: 0.7
+    moveWhileAttacking: 0.05
+    damageMultiplier: 1
+    stunTime: 0
+  comboResetTime: 0.3
+  loopFromStep: 0
+  dashAttack:
+    state: Attack1
+    startTime: 0.4
+    chainedStartTime: -1
+    hitTime: 0.6
+    chainTime: 1.08
+    endTime: 1.2
+    lunge: 1.2
+    moveWhileAttacking: 0
+    damageMultiplier: 1.6
+    stunTime: 0
+  projectilePrefab: {fileID: 0}
+  projectileSpeed: 18
+  projectileLife: 1.5
+  muzzleOffset: {x: 0.4, y: 0.6, z: 0.6}
+  autoAim: 1

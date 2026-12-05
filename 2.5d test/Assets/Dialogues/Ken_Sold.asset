@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 10882ca948f80044db4980326eea82d1, type: 3}
+  m_Name: Ken_Sold
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueSO
+  lines:
+  - speakerName: "\u041A\u0435\u043D"
+    portrait: {fileID: 21300000, guid: 9c64694671e395045a49f731f88f5625, type: 3}
+    portraitOnRight: 1
+    text: "\u0421\u0422\u0410\u0412\u041A\u0410 \u0422\u0420\u0418! \u041F\u0420\u041E\u0414\u0410\u041D\u041E!\n\u0418
+      \u044D\u0442\u0438 \u043C\u0430\u043B\u0435\u043D\u044C\u043A\u0438\u0435 \u043A\u043E\u0441\u0442\u044E\u043C\u044B
+      \u0438 \u0437\u0435\u043B\u044C\u0435 \u0440\u043E\u0441\u0442\u0430 \u0434\u043E\u0441\u0442\u0430\u044E\u0442\u0441\u044F\u2026\u041B\u0410\u0420\u041F\u0415\u0420\u0423
+      \u041B\u042D\u0420\u0420\u0418\u2026\u0441\u043F\u0430\u0441\u0438\u0431\u043E!!!"
+  choices: []
+  next: {fileID: 11400000, guid: f52d6c4d26a9b37458212926f11c7722, type: 2}

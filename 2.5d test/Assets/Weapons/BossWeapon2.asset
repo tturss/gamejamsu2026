@@ -1,0 +1,67 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 26a14796e31607d48aa17d1554eab52f, type: 3}
+  m_Name: BossWeapon2
+  m_EditorClassIdentifier: Assembly-CSharp::WeaponSO
+  displayName: "\u041F\u043E\u0441\u043E\u0445"
+  icon: {fileID: 21300000, guid: 27c7062f7faf43348becbf257bb1cb2f, type: 3}
+  modelPrefab: {fileID: 0}
+  damageScale: 0.8
+  range: 18
+  arc: 50
+  attackSpeed: 1
+  holdToRepeat: 0
+  hitStop: -1
+  attackSound: {fileID: 8300000, guid: 381d51684b8862d44ad0cb2ee42fdefe, type: 3}
+  attackVolume: 0.7
+  soundAtHit: 0
+  soundSkip: 0
+  attackPitch: 1
+  combo:
+  - state: staff_attack1
+    startTime: 0
+    chainedStartTime: 0.24
+    hitTime: 0.38
+    chainTime: 0.8
+    endTime: 0.96
+    lunge: 0
+    moveWhileAttacking: 0
+    damageMultiplier: 1
+    stunTime: 0
+  - state: staff_attack2
+    startTime: 0
+    chainedStartTime: -1
+    hitTime: 0.26
+    chainTime: 0.64
+    endTime: 0.8
+    lunge: 0
+    moveWhileAttacking: 0
+    damageMultiplier: 1.1
+    stunTime: 0
+  comboResetTime: 0.4
+  loopFromStep: 0
+  dashAttack:
+    state: staff_attack2
+    startTime: 0
+    chainedStartTime: -1
+    hitTime: 0.26
+    chainTime: 0.64
+    endTime: 0.8
+    lunge: 0
+    moveWhileAttacking: 0
+    damageMultiplier: 1.3
+    stunTime: 0
+  projectilePrefab: {fileID: 634934822094028763, guid: 17745bac8ff4b9b43aa2973df81fc49e, type: 3}
+  projectileSpeed: 20
+  projectileLife: 1.2
+  muzzleOffset: {x: 0.45, y: 0.6, z: 0.5}
+  autoAim: 1

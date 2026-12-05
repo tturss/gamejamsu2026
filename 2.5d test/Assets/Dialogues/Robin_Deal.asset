@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 10882ca948f80044db4980326eea82d1, type: 3}
+  m_Name: Robin_Deal
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueSO
+  lines:
+  - speakerName: "\u0420\u043E\u0431\u0438\u043D"
+    portrait: {fileID: 21300000, guid: 619b878c1714de143b13a93fcc220d72, type: 3}
+    portraitOnRight: 1
+    text: "\u041E\u0445\u2026\u0438\u0437\u0432\u0438\u043D\u0438, \u0443 \u043C\u0435\u043D\u044F
+      \u0441\u043E\u0432\u0441\u0435\u043C \u043D\u0438\u0447\u0435\u0433\u043E \u0434\u043B\u044F
+      \u0442\u0435\u0431\u044F \u043D\u0435\u0442\u2026"
+  - speakerName: "\u0411\u043B\u044E-\u0414\u0436\u0435\u0439"
+    portrait: {fileID: 21300000, guid: 25938bef75513ef40b983ff1232619ee, type: 3}
+    portraitOnRight: 0
+    text: "\u0422\u044B \u043C\u0435\u043D\u044F \u043D\u0435 \u043E\u0431\u043C\u0430\u043D\u0435\u0448\u044C,
+      \u043C\u0435\u043B\u043E\u0447\u044C. \u042F \u0437\u0430\u043C\u0435\u0442\u0438\u043B\u0430,
+      \u0447\u0442\u043E \u0442\u044B \u043B\u044E\u0431\u0438\u0448\u044C \u0441\u043E\u0431\u0438\u0440\u0430\u0442\u044C
+      \u0432\u0441\u044F\u043A\u0438\u0435 \u0431\u0435\u0437\u0434\u0435\u043B\u0443\u0448\u043A\u0438\u2026\u041C\u043E\u0436\u0435\u0442
+      \u0442\u043E\u0433\u0434\u0430 \u043E\u0442\u0434\u0430\u0448\u044C \u0447\u0442\u043E-\u0442\u043E
+      \u0438\u0437 \u0441\u0432\u043E\u0435\u0439 \u043A\u043E\u043B\u043B\u0435\u043A\u0446\u0438\u0438?"
+  - speakerName: "\u0420\u043E\u0431\u0438\u043D"
+    portrait: {fileID: 21300000, guid: 619b878c1714de143b13a93fcc220d72, type: 3}
+    portraitOnRight: 1
+    text: "\u041D\u0438 \u0437\u0430 \u0447\u0442\u043E!!! \u042F \u0442\u0430\u043A
+      \u0434\u043E\u043B\u0433\u043E \u044D\u0442\u043E \u0432\u0441\u0435 \u0441\u043E\u0431\u0438\u0440\u0430\u043B\u0430\u2026"
+  - speakerName: "\u0420\u043E\u0431\u0438\u043D"
+    portrait: {fileID: 21300000, guid: 2053378ed161f6648a596024c7add26b, type: 3}
+    portraitOnRight: 1
+    text: "\u0425\u043C\u2026\u0425\u043E\u0442\u044F \u0442\u044B \u043C\u043D\u0435
+      \u043F\u043E\u043C\u043E\u0433\u043B\u0430. \u041B\u0430\u0434\u043D\u043E,
+      \u0434\u0430\u0432\u0430\u0439 \u0435\u0441\u043B\u0438 \u043E\u0431\u044B\u0433\u0440\u0430\u0435\u0448\u044C
+      \u043C\u0435\u043D\u044F, \u0442\u043E \u044F\u2026\u0442\u0430\u043A \u0438
+      \u0431\u044B\u0442\u044C\u2026\u043F\u043E\u0434\u0430\u0440\u044E \u0442\u0435\u0431\u0435
+      \u0432\u043E\u0442 \u044D\u0442\u043E!"
+  - speakerName: "\u0411\u043B\u044E-\u0414\u0436\u0435\u0439"
+    portrait: {fileID: 21300000, guid: 9b3deb2dc209f03419f140a8dc55605f, type: 3}
+    portraitOnRight: 0
+    text: "\u0425\u043C\u043C\u043C\u2026\u043F\u043E \u0440\u0443\u043A\u0430\u043C"
+  choices: []
+  next: {fileID: 0}

@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e85cc985651a22a428c373a80a2efa76, type: 3}
+  m_Name: ForestUlt
+  m_EditorClassIdentifier: Assembly-CSharp::UltimateSO
+  displayName: "\u041F\u0442\u0438\u0446\u044B-\u0441\u0442\u0440\u0430\u0436\u0438"
+  kind: 1
+  birdSprite: {fileID: 21300000, guid: 48c486f987ba96d40885f6249fe19f9f, type: 3}
+  birdCount: 3
+  cooldown: 20
+  birdSize: 0.7
+  damageScale: 1.5
+  explodeRadius: 1.6
+  runSpeed: 6
+  hopHeight: 0.5
+  hopsPerSecond: 3
+  maxRunTime: 4
+  duration: 12
+  orbitRadius: 1.6
+  orbitHopHeight: 0.15
+  orbitSpeed: 90
+  healAmount: 1
+  healInterval: 3
+  stunTime: 2

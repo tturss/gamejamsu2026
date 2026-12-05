@@ -1,0 +1,67 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 26a14796e31607d48aa17d1554eab52f, type: 3}
+  m_Name: Fists
+  m_EditorClassIdentifier: Assembly-CSharp::WeaponSO
+  displayName: "\u041F\u0435\u0440\u0447\u0430\u0442\u043A\u0438"
+  icon: {fileID: 21300000, guid: 1f82096e713b9924f99c27e7aca0ec33, type: 3}
+  modelPrefab: {fileID: 0}
+  damageScale: 1
+  range: 2
+  arc: 100
+  attackSpeed: 1
+  holdToRepeat: 0
+  hitStop: -1
+  attackSound: {fileID: 8300000, guid: 7d0f58470429e734582a5a41f7d9a43b, type: 3}
+  attackVolume: 0.85
+  soundAtHit: 0
+  soundSkip: 0
+  attackPitch: 1
+  combo:
+  - state: Attack1
+    startTime: 0
+    chainedStartTime: 0.4
+    hitTime: 0.6
+    chainTime: 1.08
+    endTime: 1.2
+    lunge: 0.4
+    moveWhileAttacking: 0.1
+    damageMultiplier: 1
+    stunTime: 0
+  - state: Attack2
+    startTime: 0
+    chainedStartTime: -1
+    hitTime: 0.04
+    chainTime: 0.48
+    endTime: 0.84
+    lunge: 0.5
+    moveWhileAttacking: 0.1
+    damageMultiplier: 1.2
+    stunTime: 0
+  comboResetTime: 0.35
+  loopFromStep: 0
+  dashAttack:
+    state: Attack2
+    startTime: 0
+    chainedStartTime: -1
+    hitTime: 0.04
+    chainTime: 0.48
+    endTime: 0.84
+    lunge: 1.2
+    moveWhileAttacking: 0
+    damageMultiplier: 1.5
+    stunTime: 0
+  projectilePrefab: {fileID: 0}
+  projectileSpeed: 18
+  projectileLife: 1.5
+  muzzleOffset: {x: 0.4, y: 0.6, z: 0.6}
+  autoAim: 1
